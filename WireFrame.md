@@ -15,3 +15,12 @@
 
 ### Creating a Business
 ![creating a business](https://user-images.githubusercontent.com/105082177/203368762-38e8ed08-a5b6-40a9-bfb3-3e87ff591967.png)
+
+### Reviews
+![reviews](https://user-images.githubusercontent.com/105082177/203369555-12d7afd0-3a92-4483-9d1a-fda60e25db96.png)
+
+
+### Bookmarks 
+![bookmarks](https://user-images.githubusercontent.com/105082177/203369406-406362e6-b3f1-4a1c-828a-d24378b6fa0a.png)
+
+
