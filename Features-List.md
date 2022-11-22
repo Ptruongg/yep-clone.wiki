@@ -20,13 +20,17 @@ Yep, a Yelp clone that allows you to create businesses, leave reviews, bookmark 
 * Logged in Users can delete their reviews.
 * Both logged in and logged out Users can view reviews.
 
-## 4. Bookmarks (Partial CRUD)
+## 4. Bookmarks (BONUS CRUD)
+* Logged in Users can create different bookmarks.
 * Logged in Users can bookmark businesses.
+* Logged in Users can edit their bookmarks page.
 * Logged in Users can remove businesses from their bookmarks.
 
-## 5. Follows (Partial CRUD)
-* Logged in Users can follow other Users 
-* Logged in Users can unfollow other Users.
+## 5. Friends (BONUS CRUD)
+* Logged in Users can add friends.
+* Logged in Users can edit their friends list.
+* Logged in Users can remove their friends from their friends list.
+* Logged in Users and logged out users can view people's friends list. 
 
 ### Future CRUDS
 
@@ -34,7 +38,7 @@ Yep, a Yelp clone that allows you to create businesses, leave reviews, bookmark 
 * The search feature will allow users to search for a specific business with the search bar.
 * The results of the research will bring users to a page that matches with the string that was searched.
 
-## 7. Google Maps 
-* Both logged out and in users are able to view the location of the business.
-* Pressing on the map will bring you to Google Maps with the location.
+## 7. Follows (BONUS CRUD)
+* Logged in Users can follow other Users 
+* Logged in Users can unfollow other Users.
 
