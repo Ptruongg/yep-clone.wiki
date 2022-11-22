@@ -27,3 +27,14 @@ Yep, a Yelp clone that allows you to create businesses, leave reviews, bookmark 
 ## 5. Follows (Partial CRUD)
 * Logged in Users can follow other Users 
 * Logged in Users can unfollow other Users.
+
+### Future CRUDS
+
+## 6. Search
+* The search feature will allow users to search for a specific business with the search bar.
+* The results of the research will bring users to a page that matches with the string that was searched.
+
+## 7. Google Maps 
+* Both logged out and in users are able to view the location of the business.
+* Pressing on the map will bring you to Google Maps with the location.
+
