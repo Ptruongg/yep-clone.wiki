@@ -55,9 +55,10 @@
 * As a logged in user, I should be able to remove a business from my bookmarks.
 * As a logged out user, I should be able to see users bookmarks.
 
-## Follows
-* Logged in users will have the ability to follow other users
-* Logged in users will have a profile page with a follow button.
-* Both logged in and logged out users can see user profiles
-  * But only logged in users have the ability to follow
-* Logged in users can unfollow other users
+## Friends
+* Logged in users will have the ability to add other users as friends.
+* Logged in users will have the ability edit their friends list.
+* Logged in users can delete friends off their friends list.
+* Both logged in and logged out users can see user's friends.
+ 
+
