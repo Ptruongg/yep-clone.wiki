@@ -38,7 +38,7 @@ Yep, a Yelp clone that allows you to create businesses, leave reviews, bookmark 
 * The search feature will allow users to search for a specific business with the search bar.
 * The results of the research will bring users to a page that matches with the string that was searched.
 
-## 7. Follows (BONUS CRUD)
-* Logged in Users can follow other Users 
-* Logged in Users can unfollow other Users.
+## 7. Google Map API (BONUS CRUD)
+* The search bar should have integrated Google API where when a word is searched the results come up with the results that matches the search as well as the locations closest to that location.
+* When on a business page clicking on "Get Directions" or the map should redirect users to the google maps page with the location and directions.
 
